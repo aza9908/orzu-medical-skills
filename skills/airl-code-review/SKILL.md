@@ -4,6 +4,19 @@ description: "VibeOps, неделя 4. Код-ревью продукта или
 argument-hint: "[пусто — полное ревью или изменения с прошлого · «полное» · «только автопроверки» · «исправить находки»]"
 ---
 
+<!-- orzu:begin. Orzu Medical note: edit orzu/notes/<skill>.md, then run sync_skills.py -->
+> **Сборка для группы Orzu Medical.** Здесь установлены только `/airl-context`,
+> `/airl-code-review` и `/airl-dwh`. Другие навыки, которые упоминаются ниже и в файлах
+> этого навыка (`/airl-spec`, `/airl-pwa`, `/airl-cybersecurity`, `/airl-devops`,
+> `/airl-hub`, `/airl-integrations`, `/airl-progress`), относятся к полному курсу AIRL
+> и в этой группе не установлены. Не предлагай их запускать. Где текст отсылает к ним,
+> сделай проверку сам в рамках этого навыка, а то, что требует сервера или инженера,
+> запиши в `REVIEW.md` как задачу для разработчика клиники. Файла
+> `references/production-readiness.md` в этой сборке нет: готовность оценивай по
+> `references/checklist.md`. В меню «Дальше» вместо `/airl-devops` и `/airl-hub`
+> предложи передать проект разработчику клиники с готовым `REVIEW.md`.
+<!-- orzu:end -->
+
 # airl-code-review — код-ревью перед запуском
 
 ## Как вести человека (общее правило навыков AIRL)

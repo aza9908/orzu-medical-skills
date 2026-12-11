@@ -1,0 +1,21 @@
+{
+ "upstream": "https://github.com/aza9908/airl-skills",
+ "commit": "8e0829726ea7fe801f13eb733eb9d2cbaa91c621",
+ "skills": [
+  "airl-code-review",
+  "airl-context",
+  "airl-dwh"
+ ],
+ "files": {
+  "airl-code-review/SKILL.md": "3e9c6c50a6b852ff9b64333d97f18cf68cddbd6042e999f696238e61ba941a51",
+  "airl-code-review/references/checklist.md": "c6332be45c8b8ea28d8722e6905b94609f55a5fa024e217126ad0e49c3bb99ac",
+  "airl-code-review/scripts/review_checks.sh": "ad5d289225c4eb4bf528de994f60478eb6d5380b51e08607372fab4532306819",
+  "airl-code-review/templates/REVIEW.md": "ddea8ea5615dab7afeed8930d236e6ff8db57fae8225ae37197078618509d68d",
+  "airl-context/SKILL.md": "49b78838d034dcf4f125533444a382247dddfeb4a97eab244ceb4650e69d1d49",
+  "airl-context/templates/CLAUDE.md": "6fd0ba141423c0ae3d8f3d1ff5fd22afe75c4c0835a2265811059d951bd45a43",
+  "airl-dwh/SKILL.md": "d589c20589ed8c2fc4bd6da84b4cb6af37b577fef8e97def644e8f328f0f302d",
+  "airl-dwh/scripts/generate_1c.py": "fb1d79e65fd354c7ef5d0ce451f5a4fc5de72cbe5b323c66eb2440a86c2726e9",
+  "airl-dwh/templates/DWH.md": "9aa132305b3d3114960843cbed77f6f6a743906ebbfc9b2abf4ad3380d650af3",
+  "airl-dwh/templates/metrics_contract.sql": "5542b0e26bdb1d4d1620e3b37d3c9187365e8b9ecf314bfb1b15c85fa75db06e"
+ }
+}
